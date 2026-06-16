@@ -1,0 +1,37 @@
+# Prompts Used
+
+## Prompt 1
+
+Generate 10 scroll-stopping UGC ad hooks for a Vitamin C Face Serum.
+
+Requirements:
+- Short and catchy
+- Suitable for Instagram Reels
+- Human sounding
+
+---
+
+## Prompt 2
+
+Act as a UGC content creator.
+
+Create a 30-second Instagram Reel ad for GlowPure Vitamin C Face Serum.
+
+Structure:
+- Hook
+- Problem
+- Solution
+- Personal Experience
+- CTA
+
+---
+
+## Prompt 3
+
+Create Instagram captions and call-to-action lines for a Vitamin C Face Serum.
+
+Include:
+- Benefits
+- Emojis
+- Hashtags
+- Strong CTA
